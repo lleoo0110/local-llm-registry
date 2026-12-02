@@ -5,7 +5,7 @@
 - `registry/local-models.json`: モデルごとの取得元（Hugging Face のリポジトリと版），大きさ，推奨メモリ，ライセンス名
 - `registry/local-models.schema.json`: 上の一覧の JSON Schema
 - `registry/watch.json`: 自動更新が新しいモデルを探す規則
-- `releases.json`: 版番号の一覧
+- `releases.json`: 版番号の一覧．アプリ内の更新を持たない古い版（1.0.0）だけが読む．入れ直しを促すために 1 回だけ版を上げ，以後は更新しない．アプリ内の更新を持つ版は公開リポ `lleoo0110/app-releases` の `releases.json` を読む
 
 3 アプリ（PaperStudioAI・Tsuzuri・GraphBCI）が台帳と設定画面をどう扱うかは [SPEC.md](SPEC.md) にある．各アプリの同梱台帳へは `scripts/sync_registry.py` で取り込む．
 
